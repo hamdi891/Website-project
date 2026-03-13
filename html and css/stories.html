@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - شارك قصصك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* التنسيقات العامة للحفاظ على الهوية البصرية للموقع */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            /* تدرج لوني أزرق سماوي متناسق مع الخلفيات السابقة */
+            background: #BEDBFF;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* الهيدر وشريط البحث الموحد */
+        header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .menu-icon {
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            cursor: pointer;
+        }
+
+        .menu-icon div {
+            width: 30px;
+            height: 3px;
+            background-color: #333;
+            margin: 5px 0;
+        }
+
+        .search-container {
+            width: 50%;
+            max-width: 600px;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 12px 25px;
+            border-radius: 25px;
+            border: 1px solid #555;
+            background-color: rgba(255, 255, 255, 0.4);
+            font-size: 1rem;
+            outline: none;
+            text-align: center;
+        }
+
+        /* الحاوية الرئيسية للمحتوى */
+        .content-layout {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: flex-start;
+            padding: 40px 5%;
+            flex-grow: 1;
+        }
+
+        /* شبكة الفيديوهات */
+        .video-grid {
+            flex: 1.5;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            max-width: 650px;
+        }
+
+        .video-card {
+            background: #fff;
+            border: 2px solid #333;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.1);
+        }
+
+        .video-thumbnail {
+            width: 100%;
+            height: 180px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .video-thumbnail img {
+            width: 70%;
+            height: 70%;
+            object-fit: cover;
+        }
+
+        .video-desc {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            background-color: #f9f9f9;
+            border-top: 1px solid #eee;
+        }
+
+        /* قسم النص الجانبي */
+        .text-side {
+            flex: 1;
+            text-align: center;
+            padding: 20px;
+            min-width: 350px;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .sub-text {
+            font-size: 1.5rem;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .add-video-btn {
+            background-color: #8ce8ac; /* نفس لون زر الإضافة في الصفحات السابقة */
+            color: #000;
+            border: 1px solid #333;
+            padding: 12px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 0px #333;
+        }
+
+        .add-video-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 0px #333;
+        }
+
+        /* صورة الزاوية السفلية */
+        .corner-img {
+            margin-top: 40px;
+            max-width: 250px;
+            filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.1));
+        }
+
+        /* التجاوب */
+        @media (max-width: 900px) {
+            .content-layout { flex-direction: column-reverse; align-items: center; }
+            .video-grid { grid-template-columns: 1fr; width: 100%; }
+            .main-title { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="menu-icon">
+            <div></div><div></div><div></div>
+        </div>
+        <div class="search-container">
+            <input type="text" placeholder="بحث...">
+        </div>
+    </header>
+
+    <main class="content-layout">
+        
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="video-play.png" alt="Video">
+                </div>
+                <div class="video-desc">وصف الفيديو</div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="video-play.png" alt="Video">
+                </div>
+                <div class="video-desc">وصف الفيديو</div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="video-play.png" alt="Video">
+                </div>
+                <div class="video-desc">وصف الفيديو</div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <img src="video-play.png" alt="Video">
+                </div>
+                <div class="video-desc">وصف الفيديو</div>
+            </div>
+        </div>
+
+        <div class="text-side">
+            <h1 class="main-title">شارك قصصك</h1>
+            <p class="sub-text">
+                شاهد واستمع إلى تجارب حقيقية لأشخاص تجاوزوا التحديات وحققوا المستحيل.
+            </p>
+            <a href="sharestory.html"><button class="add-video-btn">إضافة فيديو</button></a>
+            <br>
+            <img class="corner-img" src="stories.png" alt="تحفيز">
+        </div>
+
+    </main>
+
+</body>
+</html>

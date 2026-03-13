@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - إضافة عنصر للتبرع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* إعدادات عامة للحفاظ على تناسق الموقع */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            /* تدرج لوني أخضر ليموني هادئ يتناسب مع خلفيات الموقع */
+            background: #74D4FF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 50px;
+        }
+
+        /* شبكة الحقول (Grid) كما في الصورة */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px 50px;
+            margin-bottom: 50px;
+        }
+
+        .input-group {
+            text-align: right;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 20px;
+            background-color: #f8f9fa; /* رمادي فاتح جداً للحقول */
+            font-size: 1.1rem;
+            outline: none;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* حقل طريقة التواصل (يأخذ عرض كامل) */
+        .full-width {
+            grid-column: 1 / span 2;
+        }
+
+        /* الأزرار السفلية */
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 12px 60px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+            min-width: 180px;
+        }
+
+        /* زر التبرع - أخضر متناسق */
+        .btn-donate {
+            background-color: #00ce9b;
+            color: #000;
+        }
+
+        .btn-donate:hover {
+            background-color: #00b386;
+            transform: translateY(-3px);
+        }
+
+        /* زر الإلغاء - أحمر وردي */
+        .btn-cancel {
+            background-color: #ff6b6b;
+            color: #fff;
+            text-decoration: none;
+            display: inline-block;
+            line-height: 1.5;
+        }
+
+        .btn-cancel:hover {
+            background-color: #ee5253;
+            transform: translateY(-3px);
+        }
+
+        /* التجاوب للهواتف */
+        @media (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .full-width {
+                grid-column: 1;
+            }
+            .page-title { font-size: 2.5rem; }
+            .actions { flex-direction: column-reverse; align-items: center; }
+            .btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="page-title">اتبرع</h1>
+
+        <form>
+            <div class="form-grid">
+                <div class="input-group">
+                    <label>اسم العنصر:</label>
+                    <input type="text" placeholder="مثلاً: كرسي متحرك، عكاز...">
+                </div>
+                <div class="input-group">
+                    <label>الحالة:</label>
+                    <input type="text" placeholder="جديد، مستعمل بحالة جيدة...">
+                </div>
+
+                <div class="input-group">
+                    <label>السعر:</label>
+                    <input type="text" placeholder="اتركه فارغاً إذا كان مجانياً">
+                </div>
+                <div class="input-group">
+                    <label>المدينة:</label>
+                    <input type="text" placeholder="اسم مدينتك">
+                </div>
+
+                <div class="input-group full-width">
+                    <label>طريقة التواصل:</label>
+                    <input type="text" placeholder="رقم الهاتف أو رابط حساب تواصل">
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn btn-donate">اتبرع</button>
+                
+                <a href="donate.html" class="btn btn-cancel">إلغاء</a>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

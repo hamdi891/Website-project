@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - الوظائف المتاحة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* التنسيقات العامة للحفاظ على الهوية البصرية */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background-color: #BEDBFF; /* اللون الأصفر الهادئ المتناسق مع الصورة */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* الهيدر وشريط البحث */
+        header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .menu-icon {
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            cursor: pointer;
+        }
+
+        .menu-icon div {
+            width: 30px;
+            height: 3px;
+            background-color: #333;
+            margin: 5px 0;
+        }
+
+        .search-container {
+            width: 50%;
+            max-width: 600px;
+            position: relative;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 12px 25px;
+            border-radius: 25px;
+            border: 1px solid #555;
+            background-color: rgba(255, 255, 255, 0.2);
+            font-size: 1rem;
+            outline: none;
+            text-align: center;
+        }
+
+        /* الحاوية الرئيسية */
+        .content-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px 50px;
+            flex-grow: 1;
+        }
+
+        /* الكاروسيل / بطاقة الوظيفة */
+        .job-card-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            min-width: 350px;
+        }
+
+        .job-card {
+            background-color: #FAFAF9; /* نفس لون الخلفية للدمج */
+            border: 3px solid #555;
+            border-radius: 30px;
+            padding: 30px;
+            width: 320px;
+            min-height: 450px;
+            box-shadow: 10px 10px 0px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .job-logo {
+            width: 100px;
+            height: 100px;
+            border: 2px solid #066b7a;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+        }
+
+        .job-details {
+            text-align: right;
+            line-height: 2;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* أسهم التنقل */
+        .nav-arrow {
+            background-color: #066b7a;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border: none;
+            font-size: 1.5rem;
+            transition: 0.3s;
+        }
+
+        .nav-arrow:hover {
+            transform: scale(1.1);
+            background-color: #044d58;
+        }
+
+        /* قسم النصوص */
+        .text-section {
+            flex: 1;
+            min-width: 400px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 1.4rem;
+            line-height: 1.6;
+            color: #222;
+            margin-bottom: 30px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .add-job-btn {
+            background-color: #8ce8ac;
+            color: #000;
+            border: 1px solid #333;
+            padding: 12px 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 0px #333;
+        }
+
+        .add-job-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 0px #333;
+        }
+
+        /* صورة الزاوية */
+        .corner-illustration {
+            position: fixed;
+            bottom: 10px;
+            left: 20px;
+            width: 220px;
+            z-index: -1;
+        }
+
+        /* التجاوب */
+        @media (max-width: 900px) {
+            .content-section { flex-direction: column-reverse; }
+            .corner-illustration { position: static; width: 150px; margin-top: 20px; }
+            .main-title { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="menu-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="search-container">
+            <input type="text" placeholder="بحث...">
+        </div>
+    </header>
+
+    <main class="content-section">
+        
+        <div class="job-card-wrapper">
+            <button class="nav-arrow">❮</button>
+            
+            <div class="job-card">
+                <div class="job-logo">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="#066b7a"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+                </div>
+                <div class="job-details">
+                    <p>اسم الوظيفه: ............</p>
+                    <p>الشركة: ............</p>
+                    <p>الموقع: ............</p>
+                    <p>الراتب: ............</p>
+                    <p>رقم التواصل: ............</p>
+                    <p>لينك الشركة: ............</p>
+                </div>
+            </div>
+
+            <button class="nav-arrow">❯</button>
+        </div>
+
+        <div class="text-section">
+            <h1 class="main-title">الوظائف المتاحة</h1>
+            <p class="description">
+                استكشف مئات الفرص الوظيفية المصممة لتناسب قدراتك. نحن نؤمن بأن لكل شخص دور فعال في المجتمع.
+            </p>
+            <a href="addjob.html"><button class="add-job-btn">أضف وظيفة</button></a>
+        </div>
+
+    </main>
+
+    <img class="corner-illustration" src="job.png" alt="illustration">
+
+</body>
+</html>

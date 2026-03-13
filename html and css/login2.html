@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - إنشاء حساب</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* إعدادات التنسيق العامة */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            /* لون الخلفية الأخضر المريح من التصميم */
+            background-color: #26c485; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* الحاوية الرئيسية */
+        .main-wrapper {
+            display: flex;
+            width: 100%;
+            max-width: 1100px;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* قسم النموذج (Form) */
+        .form-container {
+            flex: 1.5;
+            text-align: center;
+            max-width: 450px;
+        }
+
+        .logo-title {
+            font-size: 3.5rem;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .logo-emoji {
+            font-size: 3rem;
+            color: #ffcc00;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+
+        /* تنسيق حقول الإدخال */
+        .form-group {
+            margin-bottom: 25px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background-color: #e9ecef;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .form-group input:focus {
+            outline: none;
+            background-color: #ffffff;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+
+        /* زر إنشاء الحساب */
+        .btn-submit {
+            background-color: #76d32b; /* أخضر فاتح مشرق للزر */
+            color: #000;
+            border: 2px solid #5da722;
+            padding: 12px 60px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-submit:hover {
+            background-color: #88ee32;
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        /* استجابة التصميم للشاشات الصغيرة */
+        @media (max-width: 850px) {
+            .side-image {
+                display: none; /* إخفاء الصور على الموبايل لتركيز المساحة للنموذج */
+            }
+            .logo-title {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <div class="form-container">
+            <div class="logo-title">
+                <span>سيبها علينا</span>
+                <span class="logo-emoji">💪</span>
+            </div>
+            
+            <h2 class="section-title">إنشاء حساب</h2>
+
+            <form action="#">
+                <div class="form-group">
+                    <label for="email">الإيميل</label>
+                    <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" placeholder="********" required>
+                </div>
+
+                <button type="submit" class="btn-submit">إنشاء حساب</button>
+            </form>
+        </div>
+        </div>
+    </div>
+
+</body>
+</html>

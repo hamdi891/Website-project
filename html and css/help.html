@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - مساعدة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* التنسيقات العامة للحفاظ على الهوية البصرية */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+             
+            background: #BEDBFF;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* الهيدر وشريط البحث */
+        header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .menu-icon {
+            position: absolute;
+            right: 30px;
+            top: 30px;
+            cursor: pointer;
+        }
+
+        .menu-icon div {
+            width: 30px;
+            height: 3px;
+            background-color: #333;
+            margin: 5px 0;
+        }
+
+        .search-container {
+            width: 50%;
+            max-width: 600px;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 12px 25px;
+            border-radius: 25px;
+            border: 1px solid #555;
+            background-color: rgba(255, 255, 255, 0.3);
+            font-size: 1rem;
+            outline: none;
+            text-align: center;
+        }
+
+        /* الحاوية الرئيسية */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            padding: 40px 10%;
+            flex-grow: 1;
+        }
+
+        /* بطاقة المتطوع (Volunteer Card) */
+        .card-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+            justify-content: center;
+            min-width: 350px;
+        }
+
+        .volunteer-card {
+            background-color: #FAFAF9; /* اللون اللبني الفاتح للبطاقة */
+            border-radius: 40px;
+            padding: 40px 30px;
+            width: 320px;
+            min-height: 450px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: right;
+        }
+
+        .id-icon {
+            width: 120px;
+            margin: 0 auto 40px;
+            display: block;
+        }
+
+        .volunteer-info {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #1a1a1a;
+            line-height: 2.5;
+        }
+
+        /* أسهم التنقل */
+        .nav-btn {
+            background-color: #0b2e46;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+
+        .nav-btn:hover {
+            transform: scale(1.1);
+            background-color: #154569;
+        }
+
+        /* قسم النص الرئيسي */
+        .text-section {
+            flex: 1;
+            text-align: center;
+            min-width: 400px;
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .desc {
+            font-size: 1.5rem;
+            line-height: 1.6;
+            color: #222;
+            margin-bottom: 35px;
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .action-btn {
+            background-color: #8ce8ac;
+            color: #000;
+            border: 1px solid #333;
+            padding: 12px 80px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 0px #333;
+        }
+
+        .action-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 0px #333;
+        }
+
+        /* صورة المتطوعين السفلية */
+        .bottom-illustration {
+            width: 300px;
+            margin-top: 30px;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+        }
+
+        /* التجاوب */
+        @media (max-width: 900px) {
+            .main-content { flex-direction: column-reverse; }
+            .title { font-size: 2.5rem; }
+            .search-container { width: 80%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="menu-icon">
+            <div></div><div></div><div></div>
+        </div>
+        <div class="search-container">
+            <input type="text" placeholder="بحث...">
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <div class="card-wrapper">
+            <button class="nav-btn">❮</button>
+            
+            <div class="volunteer-card">
+                <svg class="id-icon" viewBox="0 0 24 24" fill="#0b2e46">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-1c0-2.33 4.67-3.5 7-3.5s7 1.17 7 3.5v1z"/>
+                </svg>
+                <div class="volunteer-info">
+                    <p>الاسم:</p>
+                    <p>كيفية التواصل:</p>
+                </div>
+            </div>
+
+            <button class="nav-btn">❯</button>
+        </div>
+
+        <div class="text-section">
+            <h1 class="title">مساعدة</h1>
+            <p class="desc">
+                نربطك بمتطوعين مبصرين لمساعدتك في المهام اليومية عبر مكالمات الفيديو المباشرة.
+            </p>
+            <a href="helpus.html"><button class="action-btn">ساعد</button></a>
+            <br>
+            <img class="bottom-illustration" src="help2.png" alt="مجموعة متطوعين">
+        </div>
+
+    </main>
+
+</body>
+</html>

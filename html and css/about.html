@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيبها علينا - عن الموقع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            /* تدرج لوني مريح للعين ومتناسق مع الهوية */
+            background: linear-gradient(135deg, #a2c2e8 0%, #28e89d 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .about-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            width: 100%;
+            max-width: 1200px;
+            border-radius: 50px;
+            padding: 60px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .title {
+            font-size: 4.5rem; /* خط كبير وواضح جداً */
+            font-weight: 900;
+            color: #1a1a1a;
+            margin-bottom: 30px;
+        }
+
+        .highlight-text {
+            font-size: 2.2rem;
+            color: #066b7a;
+            font-weight: 700;
+            margin-bottom: 40px;
+            line-height: 1.4;
+        }
+
+        .description {
+            font-size: 1.6rem;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 50px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* شبكة المميزات */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 30px;
+            border: 2px solid #28e89d;
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            background: #f0fff4;
+        }
+
+        .feature-box h3 {
+            font-size: 1.8rem;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+        }
+
+        .feature-box p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        /* زر العودة للرئيسية */
+        .back-btn {
+            margin-top: 60px;
+            display: inline-block;
+            padding: 15px 50px;
+            background-color: #1a1a1a;
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #333;
+            padding: 15px 70px;
+        }
+
+        @media (max-width: 768px) {
+            .title { font-size: 2.5rem; }
+            .highlight-text { font-size: 1.5rem; }
+            .description { font-size: 1.2rem; }
+            .about-card { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="about-card">
+        <h1 class="title">سيبها علينا💪</h1>
+        <p class="highlight-text">منصة متكاملة وُجدت لدعم وتسهيل حياة أبطال التحدي.</p>
+        
+        <p class="description">
+            نحن نؤمن بأن كل شخص له دور فعال في المجتمع. "سيبها علينا" هي همزة الوصل التي تجمع بين ذوي الهمم وبين الفرص المتاحة؛ سواء كانت فرص عمل، مساعدات فورية، أو أدوات مساعدة تساهم في جعل حياتهم اليومية أسهل وأجمل.
+        </p>
+
+        <div class="features-grid">
+            <div class="feature-box">
+                <h3>💼 فرص العمل</h3>
+                <p>نوفر منصة لعرض الوظائف المصممة لتناسب قدراتكم المختلفة.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🤝 مساعدة فورية</h3>
+                <p>نربطكم بمتطوعين مستعدين للمساعدة عبر مكالمات الفيديو المباشرة.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🛒 سوق الأدوات</h3>
+                <p>مساحة لتبادل وبيع الأجهزة الطبية والأدوات المساعدة بأسعار رمزية.</p>
+            </div>
+            <div class="feature-box">
+                <h3>📖 قصص ملهمة</h3>
+                <p>مكان لمشاركة تجاربكم وبث الأمل في نفوس الجميع.</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-btn">العودة للرئيسية</a>
+    </div>
+
+</body>
+</html>
